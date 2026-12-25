@@ -2,6 +2,12 @@
 <html>
 <head>
   <title>Large cardinals, BTEE, and NFU-like theories</title>
+  <style>
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+    }
+  </style>
   <script>
   MathJax = {
     tex: {
@@ -20,24 +26,24 @@
 
 <p>The theories on the same row are equiconsistent.</p>
 
-<table style="border:1px solid black;">
+<table style="border: 1px solid black;">
 <tr>
 	<th>ZFC + Large cardinal</th>
 	<th>BTEE-like</th>
 	<th>NFU-like</th>
 </tr>
 <tr>
-	<td>$\mathsf{ZFC} + \{\Sigma_n\text{-correct }n\text{-Mahlo} \mid n<\omega\}$</td>
+	<td>$\mathsf{ZFC} + \{\exists n\text{-Mahlo} \mid n<\omega\}$</td>
 	<td>?</td>
-	<td>$\mathsf{NFUA}$</td>
+	<td>$\mathsf{NFUA}$<sup><a href="#mahlo-1"><i>source</i></a></sup></td>
 </tr>
 <tr>
-	<td>$\mathsf{ZFC} + \{n\text{-subtle} \mid n<\omega\}$</td>
+	<td>$\mathsf{ZFC} + \{\existsn\text{-subtle} \mid n<\omega\}$</td>
 	<td>$\mathrm{BTEE}$<sup><a href="#subtle-2"><i>source</i></a></sup></td>
 	<td>?</td>
 </tr>
 <tr>
-	<td>$\mathsf{ZFC} + \{\Sigma_n\text{-correct }n\text{-baby measurable} \mid n<\omega\}$<sup><a href="#baby-measurable-1"><i>source</i></a></sup></td>
+	<td>$\mathsf{ZFC} + \{\exists\Sigma_n\text{-correct }n\text{-baby measurable} \mid n<\omega\}$<sup><a href="#baby-measurable-1"><i>source</i></a></sup></td>
 	<td>$\mathsf{BTEE} + ``\operatorname{crit}(j)\cap\phi\text{ exists}"$ (for bounded-quantifier $\phi$ allowing parameters and $j$)<sup><a href="#baby-measurable-2-3"><i>source</i></a></sup></td>
 	<td>$\mathsf{NFUM}$<sup><a href="#baby-measurable-2-3"><i>source</i></a></sup></td>
 </tr>
@@ -46,6 +52,7 @@
 <hr />
 <h2>Sources</h2>
 <ul>
+	<li id="mahlo-1" />Holmes, "<a href="https://randall-holmes.github.io/Papers/nfumcorrected.pdf">Strong axioms of infinity in $NFU$</a>" (2020), p. 16. Accessed 25 December 2026.
 	<li id="subtle-2" />Taranovsky, "<a href="https://taranovsky.github.io/BTEE.html">Elementarily self-embeddable models of ZFC</a>" (2020), theorem 3.2. Accessed 25 December 2026.
 	<li id="baby-measurable-1" />Bovykin, McKenzie, "<a href="https://www.researchgate.net/publication/325386597_Ramsey-like_cardinals_that_characterise_the_exact_consistency_strength_of_NFUM">The exact strength of $\mathrm{NFUM}$ in terms of a new large cardinal notion</a>" (2012). Accessed 25 December 2026.
 	<li id="baby-measurable-2-3" />Taranovsky, "<a href="https://taranovsky.github.io/BTEE.html">Elementarily self-embeddable models of ZFC</a>" (2020), theorem 6.1. Accessed 25 December 2026. Schlicht, "<a href="https://philippschlicht.github.io/slides/2022_Torino.pdf">Baby measurable cardinals</a>", p. 17. Talk slides, 2022. Accessed 25 December 2026.
